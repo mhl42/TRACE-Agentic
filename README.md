@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/trace-agentic-banner.svg" alt="TRACE for Agentic AI — threat modelling for systems that read, decide, and act">
+  <img src="assets/trace-agentic-banner.svg" alt="TRACE for Agentic AI · threat modelling methodology · MHL 42" width="100%">
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@ The additions are optional by design: a short applicability screen decides which
 | Canonical source | [github.com/oak-security/TRACE](https://github.com/oak-security/TRACE) | [github.com/MHL42/TRACE-Agentic](https://github.com/MHL42/TRACE-Agentic) |
 | Core model, phases, gates, quality criteria | Defined | **Unchanged**, restated in full in [Part I of the specification](METHODOLOGY.md#part-i--the-trace-methodology) so the document stands alone; each section links back to the original |
 | Agentic model objects, optional phases A0–A6, crosswalks | — | **Added**, in [Part II](METHODOLOGY.md#part-ii--the-agentic-extension) and [`mappings/`](mappings/) |
-| Licence | CC BY 4.0 | CC BY 4.0 (documentation); MIT (the small generator script in `tools/`) |
+| Licence | CC BY 4.0 | CC BY 4.0 (documentation); MIT (`tools/`); MHL · 42 brand assets reserved |
 | Status | Working methodology | Working adaptation, v0.1 |
 
 The TRACE name and marks belong to Oak Security; see the original [trademark policy](https://github.com/oak-security/TRACE/blob/main/TRADEMARKS.md) and [`NOTICE.md`](NOTICE.md).
@@ -36,19 +36,18 @@ The TRACE name and marks belong to Oak Security; see the original [trademark pol
 ## The extension at a glance
 
 ```mermaid
-flowchart LR
-    subgraph Core["TRACE core workflow (unchanged)"]
-        direction LR
-        P0["0. Scope"] --> P1["1. Ingest"] --> P2["2. Model"] --> P3["3. STRIDE"] --> P4["4. Attack trees"] --> P5["5. Collusion"] --> P6["6. Roadmap"]
-    end
-    A0["A0. Applicability screen"] -.-> P0
-    A2["A2. Agentic model extension"] -.-> P2
-    A3["A3. ATLAS enumeration + GenAI risk tags"] -.-> P3
-    A4["A4. ATLAS-chained and agent-as-attacker trees"] -.-> P4
-    A5["A5. Autonomy and multi-agent inspection"] -.-> P5
-    A6["A6. Control mapping + AI RMF alignment"] -.-> P6
-    classDef opt fill:none,stroke-dasharray:4 3;
-    class A0,A2,A3,A4,A5,A6 opt;
+flowchart TB
+    P0["<b>0 · Scope and source inventory</b><br/>+ A0 · Agentic applicability screen"]
+    P1["<b>1 · Ingest sources</b>"]
+    P2["<b>2 · Construct TRACE model</b><br/>+ A2 · Agentic model extension"]
+    P3["<b>3 · STRIDE identification and ranking</b><br/>+ A3 · ATLAS enumeration and GenAI risk tags"]
+    P4["<b>4 · Build attack trees</b><br/>+ A4 · ATLAS-chained and agent-as-attacker trees"]
+    P5["<b>5 · Collusion and coordination inspection</b><br/>+ A5 · Autonomy and multi-agent inspection"]
+    P6["<b>6 · Roadmap and report</b><br/>+ A6 · Control mapping and AI RMF alignment"]
+    P0 --> P1 --> P2 --> P3 --> P4 --> P5 --> P6
+    classDef n fill:#FAF6EE,stroke:#0E1116,stroke-width:1.5px,color:#0E1116,text-align:left;
+    class P0,P1,P2,P3,P4,P5,P6 n;
+    linkStyle default stroke:#8C877D,stroke-width:1.5px;
 ```
 
 | Phase | Attaches to | What it adds | Applies when |
@@ -67,8 +66,8 @@ flowchart LR
 - [`mappings/NIST-AI-RMF.md`](mappings/NIST-AI-RMF.md) — phases and artifacts → RMF functions and subcategories; invariants → subcategories; GenAI Profile risk categories as a tagging guide; profile action IDs a TRACE assessment evidences; trustworthiness characteristics; NIST agent-specific work to track.
 - [`mappings/RELATED-FRAMEWORKS.md`](mappings/RELATED-FRAMEWORKS.md) — how OWASP's LLM and Agentic Top 10 lists, the OWASP Agentic Security Initiative, CSA MAESTRO, the CISA/Five Eyes agentic guidance, and MITRE ATT&CK relate to the method.
 - [`CHANGES.md`](CHANGES.md) — the changes made to the original TRACE materials, as CC BY requires.
-- [`tools/gen_atlas.py`](tools/gen_atlas.py) — regenerates the ATLAS crosswalk from a newer `ATLAS-latest.yaml`; ATLAS ships monthly content releases.
-- [`assets/`](assets/) — README banner for this adaptation.
+- [`tools/gen_atlas.py`](tools/gen_atlas.py) — regenerates the ATLAS crosswalk from a newer `ATLAS-latest.yaml`; ATLAS ships monthly content releases. [`tools/make_banner.py`](tools/make_banner.py) rebuilds the README banner from the [MHL · 42 brand kit](https://github.com/mhl42/branding).
+- [`assets/`](assets/) — README banner, set in the MHL · 42 brand system.
 - [`LICENSE.md`](LICENSE.md), [`NOTICE.md`](NOTICE.md) — licence and attribution.
 
 ## Reference versions
@@ -86,7 +85,7 @@ Issues and pull requests are welcome, in particular: corrections to any framewor
 
 ## License and attribution
 
-Documentation in this repository is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/). The `tools/` script is licensed under the MIT License.
+Documentation in this repository is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/). The scripts in `tools/` are licensed under the MIT License. The MHL · 42 mark in the banner is reserved.
 
 Suggested attribution:
 

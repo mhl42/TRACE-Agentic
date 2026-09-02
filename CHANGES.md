@@ -25,8 +25,8 @@ All additions live in [Part II of the specification](METHODOLOGY.md#part-ii--the
 7. **A related-frameworks page** ([`mappings/RELATED-FRAMEWORKS.md`](mappings/RELATED-FRAMEWORKS.md)).
 8. **Extended AI co-working guidance** for the case where the target is itself an AI agent and the sources may be hostile (Part II §13).
 9. **Extended output quality criteria** (Part II §14).
-10. **A generator script** ([`tools/gen_atlas.py`](tools/gen_atlas.py)) so the ATLAS crosswalk can be refreshed against monthly ATLAS releases without hand-editing IDs.
-11. **A new banner** for this adaptation.
+10. **Generator scripts** ([`tools/gen_atlas.py`](tools/gen_atlas.py) for the ATLAS crosswalk, [`tools/make_banner.py`](tools/make_banner.py) for the banner) so both can be regenerated rather than hand-edited.
+11. **A new banner** for this adaptation, set in the MHL · 42 brand system (publisher's mark; reserved, see `NOTICE.md`).
 
 ## What was changed in meaning
 

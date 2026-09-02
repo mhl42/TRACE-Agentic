@@ -2,7 +2,7 @@
 
 ## Documentation
 
-Except where otherwise noted, the documentation, diagrams, and visual assets in this repository are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Except where otherwise noted, the documentation and diagrams in this repository are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
 
 Canonical license deed: https://creativecommons.org/licenses/by/4.0/
 
@@ -27,6 +27,10 @@ The script in `tools/` is licensed under the MIT License:
 > The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 >
 > THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+## Brand assets
+
+The README banner in `assets/` incorporates the MHL · 42 mark of Mostly Harmless (Beyer Ventures, S.L.). The mark, the name "Mostly Harmless", and derived artwork are reserved and are **not** covered by the CC BY 4.0 licence above; see https://github.com/mhl42/branding for the brand licence. The wording and layout of the banner may be reused under CC BY 4.0 without the mark.
 
 ## Third-party materials
 

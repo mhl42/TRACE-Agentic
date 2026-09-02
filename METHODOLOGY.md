@@ -87,6 +87,9 @@ flowchart LR
     Edges --> Threats
     Threats --> Trees["Attack trees"]
     Trees --> Roadmap["Mitigation roadmap"]
+    classDef n fill:#FAF6EE,stroke:#0E1116,stroke-width:1.5px,color:#0E1116;
+    class Sources,Model,Actors,Roles,Assets,Invariants,Edges,Threats,Trees,Roadmap n;
+    linkStyle default stroke:#8C877D,stroke-width:1.5px;
 ```
 
 Two properties of the model matter more than the object list. First, every object should be tied to evidence; an object that cannot be tied to a source is recorded as an inferred assumption rather than silently treated as fact. Second, invariants and edges are first-class: the method is distinct from generic threat modelling precisely because it models "what must stay true" and "where control crosses a boundary" directly, rather than deriving them from a component list.
@@ -104,6 +107,9 @@ flowchart TD
     Protocols --> PInputs["Specifications, policies, mechanisms, governance rules, economic models, code"]
     Systems --> SInputs["Architecture docs, diagrams, cloud, SaaS, identity, CI/CD, deployment, runbooks"]
     Organisations --> OInputs["Workshops, interviews, access reviews, custody procedures, incident response, vendor and team practices"]
+    classDef n fill:#FAF6EE,stroke:#0E1116,stroke-width:1.5px,color:#0E1116;
+    class TRACE,Protocols,Systems,Organisations,PInputs,SInputs,OInputs n;
+    linkStyle default stroke:#8C877D,stroke-width:1.5px;
 ```
 
 ### 4.1 TRACE for Protocols
@@ -147,6 +153,11 @@ flowchart LR
     Gate1{"Human decision point"} -.-> STRIDE
     Gate2{"Human decision point"} -.-> Trees
     Gate3{"Human decision point"} -.-> Roadmap
+    classDef n fill:#FAF6EE,stroke:#0E1116,stroke-width:1.5px,color:#0E1116;
+    classDef gate fill:#FAF6EE,stroke:#0E1116,stroke-width:1.5px,stroke-dasharray:6 4,color:#0E1116;
+    class Scope,Ingest,Model,STRIDE,Trees,Collusion,Roadmap n;
+    class Gate0,Gate1,Gate2,Gate3 gate;
+    linkStyle default stroke:#8C877D,stroke-width:1.5px;
 ```
 
 ### Phase 0 — Scope and Source Inventory
@@ -232,19 +243,18 @@ An **agentic AI system** for the purposes of this extension is a system in which
 The extension keeps every TRACE object, phase, gate, and criterion unchanged. It adds **optional phases**, labelled `A` and numbered to match the core phase they attach to, plus a small set of **agentic model objects** and two **crosswalks** (to [MITRE ATLAS](https://atlas.mitre.org/) and to the [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) with its [Generative AI Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)). Each A-phase is applied only when Phase A0 shows that it makes sense for the target.
 
 ```mermaid
-flowchart LR
-    subgraph Core["TRACE core workflow (unchanged)"]
-        direction LR
-        P0["0. Scope"] --> P1["1. Ingest"] --> P2["2. Model"] --> P3["3. STRIDE"] --> P4["4. Attack trees"] --> P5["5. Collusion"] --> P6["6. Roadmap"]
-    end
-    A0["A0. Agentic applicability screen"] -.-> P0
-    A2["A2. Agentic model extension"] -.-> P2
-    A3["A3. ATLAS-guided enumeration and GenAI risk tagging"] -.-> P3
-    A4["A4. ATLAS-chained attack trees and agent-as-attacker trees"] -.-> P4
-    A5["A5. Autonomy and multi-agent inspection"] -.-> P5
-    A6["A6. Control mapping and AI RMF alignment"] -.-> P6
-    classDef opt fill:none,stroke-dasharray:4 3;
-    class A0,A2,A3,A4,A5,A6 opt;
+flowchart TB
+    P0["<b>0 · Scope and source inventory</b><br/>+ A0 · Agentic applicability screen"]
+    P1["<b>1 · Ingest sources</b>"]
+    P2["<b>2 · Construct TRACE model</b><br/>+ A2 · Agentic model extension"]
+    P3["<b>3 · STRIDE identification and ranking</b><br/>+ A3 · ATLAS enumeration and GenAI risk tags"]
+    P4["<b>4 · Build attack trees</b><br/>+ A4 · ATLAS-chained and agent-as-attacker trees"]
+    P5["<b>5 · Collusion and coordination inspection</b><br/>+ A5 · Autonomy and multi-agent inspection"]
+    P6["<b>6 · Roadmap and report</b><br/>+ A6 · Control mapping and AI RMF alignment"]
+    P0 --> P1 --> P2 --> P3 --> P4 --> P5 --> P6
+    classDef n fill:#FAF6EE,stroke:#0E1116,stroke-width:1.5px,color:#0E1116,text-align:left;
+    class P0,P1,P2,P3,P4,P5,P6 n;
+    linkStyle default stroke:#8C877D,stroke-width:1.5px;
 ```
 
 ## 10. When the Extension Applies

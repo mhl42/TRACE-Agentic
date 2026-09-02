@@ -1,6 +1,6 @@
 # Changes from the Original TRACE Materials
 
-The Creative Commons Attribution 4.0 licence under which Oak Security publishes [TRACE](https://github.com/oak-security/TRACE) asks adaptations to indicate what was changed. This file is that record. The baseline is the original repository at commit `5af68c4` ("Generalize TRACE positioning", May 2026).
+The Creative Commons Attribution 4.0 licence under which Oak Security publishes [TRACE](https://github.com/oak-security/TRACE) asks adaptations to indicate what was changed. Both the original method and this extension were designed by [Dr. Stefan Beyer](https://www.linkedin.com/in/st-beyer/); the record below is about the *materials*, not authorship. This file is that record. The baseline is the original repository at commit `5af68c4` ("Generalize TRACE positioning", May 2026).
 
 ## What was kept, and how
 

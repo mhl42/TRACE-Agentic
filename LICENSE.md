@@ -8,11 +8,11 @@ Canonical license deed: https://creativecommons.org/licenses/by/4.0/
 
 Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 
-This repository is an adaptation of the TRACE threat modelling methodology developed by Oak Security, which is itself licensed under CC BY 4.0 at https://github.com/oak-security/TRACE. The changes made are described in `CHANGES.md`, as the original licence requires.
+This repository is an adaptation of the TRACE threat modelling methodology, designed by Dr. Stefan Beyer and published by Oak Security, which is itself licensed under CC BY 4.0 at https://github.com/oak-security/TRACE. The changes made are described in `CHANGES.md`, as the original licence requires.
 
 Suggested attribution for this repository:
 
-> Adapted from the TRACE threat modelling methodology developed by Oak Security (https://github.com/oak-security/TRACE), licensed under CC BY 4.0. Agentic extension by MHL42 (https://github.com/MHL42/TRACE-Agentic), licensed under CC BY 4.0.
+> TRACE for Agentic AI, designed by Dr. Stefan Beyer. Adapted from the TRACE threat modelling methodology by Dr. Stefan Beyer, published by Oak Security (https://github.com/oak-security/TRACE), licensed under CC BY 4.0. Agentic extension published by MHL42 (https://github.com/MHL42/TRACE-Agentic), licensed under CC BY 4.0.
 
 If you modify these materials further, indicate that changes were made, and do not imply that Oak Security or MHL42 endorses your modified version.
 

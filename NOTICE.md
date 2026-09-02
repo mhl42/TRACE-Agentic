@@ -2,7 +2,7 @@
 
 ## Attribution
 
-**TRACE for Agentic AI** is an adaptation of the TRACE threat modelling methodology developed by Oak Security and published at https://github.com/oak-security/TRACE under CC BY 4.0. This repository is maintained by MHL42. The changes made to the original materials are identified in `CHANGES.md`.
+**TRACE for Agentic AI** was designed by [Dr. Stefan Beyer](https://www.linkedin.com/in/st-beyer/), who also designed the original TRACE threat modelling methodology at Oak Security. TRACE is published by Oak Security at https://github.com/oak-security/TRACE under CC BY 4.0; this adaptation is published and maintained by MHL42 (Mostly Harmless). The changes made to the original materials are identified in `CHANGES.md`.
 
 ## Marks
 

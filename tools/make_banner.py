@@ -90,7 +90,7 @@ a(p)
 # subheading
 p, _ = text_path("Threat actors · Roles · Assets · Critical invariants · Edges", 'md', 27, LX, 262, tracking=-0.01, fill=INK, opacity=0.68)
 a(p)
-p, _ = text_path("Optional phases for AI systems that read, decide and act.", 'rg', 24, LX, 300, fill=INK, opacity=0.68)
+p, _ = text_path("Designed by Dr. Stefan Beyer. Optional phases for systems that read, decide and act.", 'rg', 23, LX, 300, fill=INK, opacity=0.68)
 a(p)
 # hairline divider
 a(f'<rect x="{LX}" y="332" width="{W - LX - 380}" height="1" fill="{INK}" fill-opacity="0.14"/>')

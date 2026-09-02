@@ -1,6 +1,6 @@
 # TRACE for Agentic AI — Methodology Specification
 
-> **Adapted from TRACE.** This specification is an adaptation of the [TRACE threat modelling methodology](https://github.com/oak-security/TRACE) developed by Oak Security and licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Part I restates the original methodology in full so that this document can be used on its own; the canonical source for TRACE itself remains the original [`METHODOLOGY.md`](https://github.com/oak-security/TRACE/blob/main/METHODOLOGY.md). Part II adds optional phases for agentic AI systems. All additions are identified in [`CHANGES.md`](CHANGES.md). See [`NOTICE.md`](NOTICE.md) for attribution.
+> **Adapted from TRACE.** This specification is an adaptation of the [TRACE threat modelling methodology](https://github.com/oak-security/TRACE), designed by [Dr. Stefan Beyer](https://www.linkedin.com/in/st-beyer/) at Oak Security and licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Part I restates the original methodology in full so that this document can be used on its own; the canonical source for TRACE itself remains the original [`METHODOLOGY.md`](https://github.com/oak-security/TRACE/blob/main/METHODOLOGY.md). Part II adds optional phases for agentic AI systems, also designed by Dr. Stefan Beyer, at Mostly Harmless (MHL · 42). All additions are identified in [`CHANGES.md`](CHANGES.md). See [`NOTICE.md`](NOTICE.md) for attribution.
 
 **Document status:** working specification, version 0.1 (September 2026). External references were checked against MITRE ATLAS content release 2026.08, NIST AI 100-1 (AI RMF 1.0), NIST AI 600-1 (Generative AI Profile), and the NIST agent-security work published up to August 2026.
 
@@ -31,7 +31,7 @@
 
 # Part I — The TRACE Methodology
 
-Part I describes the TRACE methodology as published by Oak Security. It is a restatement, not a replacement: wording has been condensed and reorganised, but no phase, object, gate, or criterion has been removed. Where this document paraphrases, the original section is linked so the reader can check the authoritative text.
+Part I describes the TRACE methodology as designed by Dr. Stefan Beyer and published by Oak Security. It is a restatement, not a replacement: wording has been condensed and reorganised, but no phase, object, gate, or criterion has been removed. Where this document paraphrases, the original section is linked so the reader can check the authoritative text.
 
 ## 1. Purpose and Design Drivers
 
@@ -488,8 +488,8 @@ The extension is a **threat-modelling method that consumes** these frameworks; i
 
 ## Licensing and Attribution
 
-This specification is an adaptation of the TRACE methodology developed by Oak Security and is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Suggested attribution:
+TRACE and the agentic extension were designed by [Dr. Stefan Beyer](https://www.linkedin.com/in/st-beyer/). This specification is an adaptation of the TRACE methodology published by Oak Security and is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Suggested attribution:
 
-> Adapted from the TRACE threat modelling methodology developed by Oak Security (https://github.com/oak-security/TRACE), licensed under CC BY 4.0. Agentic extension by MHL42 (https://github.com/MHL42/TRACE-Agentic). Changes are described in CHANGES.md.
+> TRACE for Agentic AI, designed by Dr. Stefan Beyer. Adapted from the TRACE threat modelling methodology by Dr. Stefan Beyer, published by Oak Security (https://github.com/oak-security/TRACE), licensed under CC BY 4.0. Agentic extension published by MHL42 (https://github.com/MHL42/TRACE-Agentic). Changes are described in CHANGES.md.
 
 TRACE and Oak Security names and marks belong to Oak Security. See [`LICENSE.md`](LICENSE.md) and [`NOTICE.md`](NOTICE.md). MITRE ATLAS™ and its content are © The MITRE Corporation; the [ATLAS data](https://github.com/mitre-atlas/atlas-data) is published under the Apache License 2.0, and technique, tactic, and mitigation names and IDs are referenced here, not reproduced. NIST publications are works of the U.S. Government and are not subject to copyright in the United States.

@@ -11,9 +11,9 @@
 
 # TRACE for Agentic AI
 
-**TRACE for Agentic AI** is an adaptation of [TRACE](https://github.com/oak-security/TRACE), the threat modelling methodology developed by Oak Security for organisations with heterogeneous, decentralised, cloud-first and remote-first operating environments. TRACE models **T**hreat actors, **R**oles, **A**ssets, **C**ritical invariants, and **E**dges, then moves through STRIDE threat identification, attack trees, collusion inspection, and a mitigation roadmap, with explicit human approval gates between phases.
+**TRACE for Agentic AI** is an adaptation of [TRACE](https://github.com/oak-security/TRACE), the threat modelling methodology designed by [Dr. Stefan Beyer](https://www.linkedin.com/in/st-beyer/) at Oak Security for organisations with heterogeneous, decentralised, cloud-first and remote-first operating environments. TRACE models **T**hreat actors, **R**oles, **A**ssets, **C**ritical invariants, and **E**dges, then moves through STRIDE threat identification, attack trees, collusion inspection, and a mitigation roadmap, with explicit human approval gates between phases.
 
-This adaptation keeps TRACE intact and adds a set of **optional phases** for systems in which an AI model perceives inputs the operator does not control, decides with some latitude, and acts through tools, code, messages, or other agents. The additions bring in two external reference frameworks:
+This adaptation, also designed by Dr. Stefan Beyer and published by [Mostly Harmless (MHL · 42)](https://mhl42.ai), keeps TRACE intact and adds a set of **optional phases** for systems in which an AI model perceives inputs the operator does not control, decides with some latitude, and acts through tools, code, messages, or other agents. The additions bring in two external reference frameworks:
 
 - **[MITRE ATLAS](https://atlas.mitre.org/)** as the adversary-technique vocabulary — enumeration per agentic edge, attack-tree tagging, and mitigation references — checked against ATLAS content release 2026.08, which includes the full set of agent, tool, memory, and autonomous-offence techniques added during 2025–2026.
 - **[NIST AI RMF 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf)** and its **[Generative AI Profile (NIST AI 600-1)](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)** as the governance vocabulary — the twelve GenAI risk categories as threat tags, and a crosswalk from TRACE artifacts to RMF functions, subcategories, and profile action IDs.
@@ -24,7 +24,8 @@ The additions are optional by design: a short applicability screen decides which
 
 | | Original TRACE | This repository |
 |---|---|---|
-| Author | Oak Security | MHL42, adapting Oak Security's work |
+| Designed by | [Dr. Stefan Beyer](https://www.linkedin.com/in/st-beyer/), at Oak Security | [Dr. Stefan Beyer](https://www.linkedin.com/in/st-beyer/), at Mostly Harmless (MHL · 42) |
+| Published by | Oak Security | MHL42 |
 | Canonical source | [github.com/oak-security/TRACE](https://github.com/oak-security/TRACE) | [github.com/MHL42/TRACE-Agentic](https://github.com/MHL42/TRACE-Agentic) |
 | Core model, phases, gates, quality criteria | Defined | **Unchanged**, restated in full in [Part I of the specification](METHODOLOGY.md#part-i--the-trace-methodology) so the document stands alone; each section links back to the original |
 | Agentic model objects, optional phases A0–A6, crosswalks | — | **Added**, in [Part II](METHODOLOGY.md#part-ii--the-agentic-extension) and [`mappings/`](mappings/) |
@@ -79,6 +80,10 @@ flowchart TB
 | NIST GenAI Profile | NIST AI 600-1 | July 2024 |
 | Original TRACE | [`oak-security/TRACE`](https://github.com/oak-security/TRACE) at commit `5af68c4` | May 2026 |
 
+## Author
+
+Both the original TRACE methodology and the agentic extension in this repository were designed by [Dr. Stefan Beyer](https://www.linkedin.com/in/st-beyer/). TRACE was developed through his security work at Oak Security, where it is published; the agentic extension was developed at Mostly Harmless (MHL · 42), his AI security practice for agentic systems, and is used in its design and review engagements.
+
 ## Contributing
 
 Issues and pull requests are welcome, in particular: corrections to any framework ID or quotation; additional ATLAS techniques that should appear on an edge; worked examples; and templates. Changes to Part I of the specification should be limited to fidelity fixes against the original TRACE text — the intent is to restate, not to fork, the core method.
@@ -89,6 +94,6 @@ Documentation in this repository is licensed under the [Creative Commons Attribu
 
 Suggested attribution:
 
-> Adapted from the TRACE threat modelling methodology developed by Oak Security (https://github.com/oak-security/TRACE), licensed under CC BY 4.0. Agentic extension by MHL42 (https://github.com/MHL42/TRACE-Agentic), licensed under CC BY 4.0.
+> TRACE for Agentic AI, designed by Dr. Stefan Beyer. Adapted from the TRACE threat modelling methodology by Dr. Stefan Beyer, published by Oak Security (https://github.com/oak-security/TRACE), licensed under CC BY 4.0. Agentic extension published by MHL42 (https://github.com/MHL42/TRACE-Agentic), licensed under CC BY 4.0.
 
 MITRE ATLAS™ is a trademark of The MITRE Corporation. NIST publications are works of the U.S. Government. See [`NOTICE.md`](NOTICE.md).

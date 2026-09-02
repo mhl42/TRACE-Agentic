@@ -1,0 +1,67 @@
+<svg width="1400" height="420" viewBox="0 0 1400 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">TRACE for Agentic AI</title>
+  <desc id="desc">README banner for TRACE for Agentic AI, an adaptation of the TRACE threat modelling methodology. A dark panel with a perceive-decide-act loop, a tool edge, and a human approval gate, readable on light and dark GitHub themes.</desc>
+  <defs>
+    <linearGradient id="agentAccent" x1="120" y1="60" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5EEAD4"/>
+      <stop offset="0.55" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#60A5FA"/>
+    </marker>
+    <marker id="arrowMuted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#7C8594"/>
+    </marker>
+  </defs>
+
+  <!-- panel -->
+  <rect x="1.5" y="1.5" width="1397" height="417" rx="30" fill="#0B0F14"/>
+  <rect x="1.5" y="1.5" width="1397" height="417" rx="30" stroke="#2A3340" stroke-width="3"/>
+  <path d="M124 62H1276" stroke="url(#agentAccent)" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- agent loop diagram (right side) -->
+  <g transform="translate(740 40) scale(0.85)">
+    <!-- untrusted input -->
+    <rect x="16" y="150" width="128" height="44" rx="10" fill="#101720" stroke="#7C8594" stroke-width="3"/>
+    <text x="80" y="178" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#C7CED8">untrusted input</text>
+    <path d="M148 172H206" stroke="#7C8594" stroke-width="4" marker-end="url(#arrowMuted)"/>
+    <text x="178" y="158" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#7C8594">ingest</text>
+
+    <!-- agent core: perceive / decide / act ring -->
+    <circle cx="300" cy="172" r="82" fill="#101720" stroke="url(#agentAccent)" stroke-width="5"/>
+    <text x="300" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">agent</text>
+    <text x="300" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#C7CED8">perceive · decide · act</text>
+    <text x="300" y="200" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#8B95A5">delegated authority</text>
+
+    <!-- memory loop -->
+    <path d="M258 96C238 60 362 60 342 96" stroke="#A78BFA" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
+    <text x="300" y="52" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#A78BFA">memory</text>
+
+    <!-- tool edge -->
+    <path d="M382 172H438" stroke="#60A5FA" stroke-width="4" marker-end="url(#arrow)"/>
+    <text x="410" y="158" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#60A5FA">tool</text>
+
+    <!-- approval gate (diamond) -->
+    <path d="M472 130L514 172L472 214L430 172Z" fill="#101720" stroke="#5EEAD4" stroke-width="4"/>
+    <text x="472" y="177" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#5EEAD4">human</text>
+
+    <!-- action -->
+    <path d="M518 172H568" stroke="#60A5FA" stroke-width="4" marker-end="url(#arrow)"/>
+    <rect x="572" y="150" width="96" height="44" rx="10" fill="#101720" stroke="#60A5FA" stroke-width="3"/>
+    <text x="620" y="178" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#FFFFFF">action</text>
+
+    <!-- boundary hint -->
+    <rect x="196" y="76" width="332" height="192" rx="18" stroke="#2A3340" stroke-width="2" stroke-dasharray="8 8"/>
+    <text x="362" y="292" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#7C8594">edges: ingestion · memory · tool · delegation · approval</text>
+  </g>
+
+  <!-- word mark (left side) -->
+  <text x="124" y="205" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="700" letter-spacing="10" fill="#FFFFFF">TRACE</text>
+  <text x="128" y="262" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="url(#agentAccent)">for Agentic AI</text>
+  <text x="128" y="308" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#C7CED8">Threat actors · Roles · Assets · Critical invariants · Edges</text>
+  <text x="128" y="338" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#8B95A5">Optional phases for systems that read, decide, and act — with MITRE ATLAS and NIST AI RMF crosswalks</text>
+
+  <!-- attribution -->
+  <text x="124" y="386" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#7C8594">Adapted from TRACE by Oak Security (CC BY 4.0) · Not an official Oak Security publication</text>
+</svg>

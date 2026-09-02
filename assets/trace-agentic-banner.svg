@@ -63,5 +63,5 @@
   <text x="128" y="338" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#8B95A5">Optional phases for systems that read, decide, and act — with MITRE ATLAS and NIST AI RMF crosswalks</text>
 
   <!-- attribution -->
-  <text x="124" y="386" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#7C8594">Adapted from TRACE by Oak Security (CC BY 4.0) · Not an official Oak Security publication</text>
+  <text x="124" y="386" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#7C8594">Adapted from TRACE by Oak Security (CC BY 4.0)</text>
 </svg>

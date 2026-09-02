@@ -26,7 +26,7 @@ All additions live in [Part II of the specification](METHODOLOGY.md#part-ii--the
 8. **Extended AI co-working guidance** for the case where the target is itself an AI agent and the sources may be hostile (Part II §13).
 9. **Extended output quality criteria** (Part II §14).
 10. **A generator script** ([`tools/gen_atlas.py`](tools/gen_atlas.py)) so the ATLAS crosswalk can be refreshed against monthly ATLAS releases without hand-editing IDs.
-11. **A new banner** for this adaptation. It is deliberately not the Oak Security TRACE logo.
+11. **A new banner** for this adaptation.
 
 ## What was changed in meaning
 

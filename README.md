@@ -31,7 +31,7 @@ The additions are optional by design: a short applicability screen decides which
 | Licence | CC BY 4.0 | CC BY 4.0 (documentation); MIT (the small generator script in `tools/`) |
 | Status | Working methodology | Working adaptation, v0.1 |
 
-This is an adaptation, not an official Oak Security publication, and it does not claim Oak Security's endorsement. The TRACE name is used descriptively under the original [trademark policy](https://github.com/oak-security/TRACE/blob/main/TRADEMARKS.md). See [`NOTICE.md`](NOTICE.md).
+The TRACE name and marks belong to Oak Security; see the original [trademark policy](https://github.com/oak-security/TRACE/blob/main/TRADEMARKS.md) and [`NOTICE.md`](NOTICE.md).
 
 ## The extension at a glance
 
@@ -68,7 +68,7 @@ flowchart LR
 - [`mappings/RELATED-FRAMEWORKS.md`](mappings/RELATED-FRAMEWORKS.md) — how OWASP's LLM and Agentic Top 10 lists, the OWASP Agentic Security Initiative, CSA MAESTRO, the CISA/Five Eyes agentic guidance, and MITRE ATT&CK relate to the method.
 - [`CHANGES.md`](CHANGES.md) — the changes made to the original TRACE materials, as CC BY requires.
 - [`tools/gen_atlas.py`](tools/gen_atlas.py) — regenerates the ATLAS crosswalk from a newer `ATLAS-latest.yaml`; ATLAS ships monthly content releases.
-- [`assets/`](assets/) — README banner for this adaptation (not Oak Security's TRACE logo).
+- [`assets/`](assets/) — README banner for this adaptation.
 - [`LICENSE.md`](LICENSE.md), [`NOTICE.md`](NOTICE.md) — licence and attribution.
 
 ## Reference versions

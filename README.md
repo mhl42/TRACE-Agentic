@@ -20,6 +20,21 @@ This adaptation, also designed by Dr. Stefan Beyer and published by [Mostly Harm
 
 The additions are optional by design: a short applicability screen decides which of them apply to a given target, and a system that merely calls a model for classification is modelled with plain TRACE.
 
+## Contributors
+
+TRACE for Agentic AI is built by these people.
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/stbeyer"><img src="https://github.com/stbeyer.png?size=160" width="80" height="80" alt=""><br><b>Stefan Beyer</b></a><br>
+      <a href="https://github.com/mhl42/TRACE-Agentic/commits?author=stbeyer">@stbeyer</a>
+    </td>
+  </tr>
+</table>
+
+The [contributors page](https://github.com/mhl42/TRACE-Agentic/graphs/contributors) has every commit.
+
 ## Relationship to the original
 
 | | Original TRACE | This repository |
